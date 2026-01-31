@@ -1,0 +1,62 @@
+type: edu
+files:
+  - name: hypercar/hypercar/__init__.py
+    visible: true
+    learner_created: false
+  - name: hypercar/hypercar/settings.py
+    visible: true
+    learner_created: false
+  - name: hypercar/hypercar/urls.py
+    visible: true
+    learner_created: false
+  - name: hypercar/hypercar/wsgi.py
+    visible: true
+    learner_created: false
+  - name: hypercar/tickets/migrations/__init__.py
+    visible: true
+    learner_created: false
+  - name: hypercar/tickets/__init__.py
+    visible: true
+    learner_created: false
+  - name: hypercar/tickets/admin.py
+    visible: true
+    learner_created: false
+  - name: hypercar/tickets/apps.py
+    visible: true
+    learner_created: false
+  - name: hypercar/tickets/models.py
+    visible: true
+    learner_created: false
+  - name: hypercar/tickets/tests.py
+    visible: true
+    learner_created: false
+  - name: hypercar/tickets/views.py
+    visible: true
+    learner_created: false
+  - name: hypercar/db.sqlite3
+    visible: true
+    learner_created: false
+  - name: hypercar/manage.py
+    visible: true
+    learner_created: false
+  - name: test/__init__.py
+    visible: true
+    learner_created: false
+  - name: test/base.py
+    visible: true
+    learner_created: false
+  - name: test/tests.py
+    visible: true
+    learner_created: false
+  - name: tests.py
+    visible: true
+    learner_created: false
+  - name: hypercar/tickets/templates/menu.html
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/85/stages/472/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Fri, 30 Jan 2026 12:13:32 UTC"
+record: 3
